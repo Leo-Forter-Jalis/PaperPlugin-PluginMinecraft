@@ -1,0 +1,5 @@
+name: PaperPlugin
+version: '1.0-SNAPSHOT'
+main: com.lfj.plugin.paperPlugin.Main
+api-version: '1.21'
+bootstrapper: com.lfj.plugin.paperPlugin.PluginBootstrapClass
